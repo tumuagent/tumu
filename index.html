@@ -184,6 +184,18 @@ section{scroll-margin-top:76px}
 .pb-photo .duo{position:absolute;inset:0;display:grid;grid-template-columns:1.25fr 1fr;gap:4px}
 .pb-photo .duo div{position:relative;overflow:hidden}
 .pb-photo .duo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.ph-name{position:absolute;left:10px;right:10px;bottom:10px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.94);font-size:12px;line-height:1.35;color:var(--muted);box-shadow:0 6px 16px rgba(14,26,68,.15)}
+.ph-name b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:13.5px;color:var(--ink)}
+.pb-photo{min-height:420px}
+.trainer-card{position:absolute;left:20px;right:20px;bottom:20px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.95);box-shadow:0 14px 32px rgba(14,26,68,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.trainer-card .tc-label{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:2px}
+.trainer-card b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;color:var(--ink)}
+.trainer-card span:last-child{display:block;font-size:13.5px;line-height:1.45;color:var(--muted);margin-top:3px}
+
+@media (min-width:960px){#people .pb-top{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);min-height:520px}}
+@media (max-width:959px){#people .pb-photo{min-height:520px}}
+@media (max-width:640px){.ph-name{display:none}}
 .pb-intro{padding:44px 44px 40px;display:flex;flex-direction:column;justify-content:center}
 .pb-kicker{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:16px}
 .pb-kicker svg{width:16px;height:16px}
@@ -424,7 +436,7 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
 
     <div class="collage" aria-hidden="true">
       <div class="ph ph-a"><img src="img/warehouse.jpg" alt="" width="1600" height="873" fetchpriority="high"></div>
-      <div class="ph ph-b"><img src="img/meeting.jpg" alt="" width="715" height="627"></div>
+      <div class="ph ph-b"><img src="img/didik-head.jpg" alt="" width="880" height="800" style="object-position:center 20%"><span class="ph-name"><b>Didik Prastowo, ST, MM</b>Trainer People Development</span></div>
       <div class="float float2">
         <span class="ic"><svg><use href="#ic-people"/></svg></span>
         <span><b>Training in-house</b><span>Leadership &amp; Jishuken</span></span>
@@ -524,9 +536,11 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
     <article class="pillar-block rv" id="people">
       <div class="pb-top">
         <div class="pb-photo">
-          <div class="duo">
-            <div><img src="img/trainer.jpg" alt="Sesi pelatihan leadership di kelas" width="624" height="613" loading="lazy"></div>
-            <div><img src="img/engineers.jpg" alt="Pendampingan tim produksi di area pabrik" width="380" height="435" loading="lazy"></div>
+          <img src="img/didik.jpg" alt="Didik Prastowo, ST, MM, trainer People Development tumu" width="930" height="1060" loading="lazy" style="object-position:center top">
+          <div class="trainer-card">
+            <span class="tc-label">Trainer</span>
+            <b>Didik Prastowo, ST, MM</b>
+            <span>Master of Management · 13 tahun pengalaman di industri manufaktur otomotif (quality, production, logistics)</span>
           </div>
         </div>
         <div class="pb-intro">
