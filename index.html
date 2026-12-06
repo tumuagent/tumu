@@ -374,6 +374,75 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn,.ind{transition:none}}
+
+/* ===== visual polish: patterns, glows, highlights ===== */
+.hero{background:
+  radial-gradient(620px 420px at 88% 8%,rgba(31,79,216,.13),transparent 62%),
+  radial-gradient(520px 380px at 0% 62%,rgba(15,155,132,.09),transparent 62%),
+  radial-gradient(420px 300px at 58% 104%,rgba(245,181,68,.12),transparent 62%),
+  linear-gradient(180deg,#F2F6FE 0%,#fff 100%)}
+.hero::before{display:none}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(31,79,216,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(31,79,216,.07) 1px,transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(ellipse 70% 80% at 72% 35%,#000 10%,transparent 72%);mask-image:radial-gradient(ellipse 70% 80% at 72% 35%,#000 10%,transparent 72%)}
+.hero .wrap{z-index:1}
+.hero .wrap{padding-bottom:120px}
+
+.facts{position:relative;z-index:2;margin-top:-64px}
+.facts-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 50px rgba(14,26,68,.10);overflow:hidden}
+.fact{display:flex;gap:14px;align-items:center;padding:22px 24px;position:relative}
+.fact + .fact::before{content:"";position:absolute;left:0;top:22%;bottom:22%;width:1px;background:var(--line)}
+.fact .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;flex:none}
+.fact .ic svg{width:22px;height:22px}
+.fact b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:800;color:var(--ink);line-height:1.1}
+.fact span{display:block;font-size:13.5px;color:var(--muted);line-height:1.35;margin-top:2px}
+@media (max-width:940px){.facts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3)::before{display:none}.fact:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:520px){.facts{margin-top:-48px}.fact{padding:16px}.fact b{font-size:18px}.fact .ic{display:none}}
+
+.tint{background:
+  radial-gradient(circle at 1px 1px,rgba(31,79,216,.10) 1px,transparent 0) 0 0/24px 24px,
+  linear-gradient(180deg,#F6F8FC,#F1F5FD)}
+#untuk-siapa{background:
+  radial-gradient(520px 360px at 100% 0%,rgba(109,84,216,.07),transparent 65%),
+  radial-gradient(520px 360px at 0% 100%,rgba(30,138,201,.07),transparent 65%),#fff}
+.ind{position:relative;overflow:hidden}
+.ind::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:currentColor;opacity:0;transition:opacity .2s}
+.ind:hover::after{opacity:1}
+.ind:nth-child(1){color:var(--blue)}.ind:nth-child(2){color:var(--amber)}.ind:nth-child(3){color:var(--violet)}
+.ind:nth-child(4){color:var(--teal)}.ind:nth-child(5){color:var(--sky)}.ind:nth-child(6){color:var(--blue)}
+.ind h3{color:var(--ink)}
+
+#people{border-top:5px solid var(--teal)}
+#system{border-top:5px solid var(--blue)}
+
+.dark{background:
+  radial-gradient(720px 420px at 92% 0%,rgba(31,79,216,.38),transparent 62%),
+  radial-gradient(520px 340px at 0% 100%,rgba(15,155,132,.20),transparent 62%),
+  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+  var(--navy)}
+
+#cara-kerja{background:radial-gradient(560px 380px at 100% 20%,rgba(15,155,132,.07),transparent 65%),#fff}
+.step::before{width:0;background:none;border-left:2px dashed #C3CEEA}
+
+/* partners marquee */
+.partners{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:stretch;overflow:hidden}
+.partners-label{flex:none;display:flex;align-items:center;gap:10px;padding:0 28px;background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;position:relative;z-index:1}
+.partners-label::after{content:"";position:absolute;right:-18px;top:0;bottom:0;width:18px;background:var(--navy);clip-path:polygon(0 0,100% 50%,0 100%)}
+.partners-label .logo-mark{width:28px;height:28px;border-radius:8px;background:#fff;color:var(--blue)}
+.partners-label .logo-mark svg{width:22px;height:22px}
+.marquee{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.m-item{display:flex;align-items:center;gap:18px;padding:16px 36px;white-space:nowrap}
+.m-item img{height:46px;width:auto}
+.m-item .m-txt{font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;color:var(--muted);font-weight:600}
+.m-item .m-txt b{color:var(--ink);font-weight:800}
+.m-sep{width:8px;height:8px;border-radius:50%;background:#F26A21;flex:none;opacity:.8}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:640px){.partners{flex-direction:column}.partners-label{padding:10px 16px;font-size:12px;justify-content:center}.partners-label::after{display:none}.m-item{padding:12px 22px;gap:12px}.m-item img{height:34px}.m-item .m-txt{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
 </style>
 </head>
 <body>
@@ -445,6 +514,19 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8h3v3H7zM14 8h3v3h-3zM7 14h3v3H7zM14 14h3v3h-3z"/></svg></span>
         <span><b>Setiap barang tercatat</b><span>Scan QR dari gudang sampai pengiriman</span></span>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- HIGHLIGHTS -->
+<section class="facts" aria-label="Sekilas tumu">
+  <div class="wrap">
+    <div class="facts-grid">
+      <div class="fact"><span class="ic c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><div><b>2 pilar</b><span>People &amp; System Development</span></div></div>
+      <div class="fact"><span class="ic c-teal"><svg><use href="#ic-people"/></svg></span><div><b>24 topik</b><span>Training leadership &amp; manufaktur</span></div></div>
+      <div class="fact"><span class="ic c-amber"><svg><use href="#ic-system"/></svg></span><div><b>3 modul inti</b><span>Inventory, produksi, purchase</span></div></div>
+      <div class="fact"><span class="ic c-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 14 9-14 9V3Z"/></svg></span><div><b>Demo live</b><span>Sistem bisa langsung dicoba</span></div></div>
     </div>
   </div>
 </section>
@@ -778,6 +860,18 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
   </div>
 </section>
 </main>
+
+
+<!-- PARTNERS -->
+<section class="partners" aria-label="Tumu Bisnis Partners">
+  <div class="partners-label"><span class="logo-mark"><svg><use href="#tumu-mark"/></svg></span><span class="t">Tumu Bisnis Partners</span></div>
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="m-item"><img src="img/xcellent-logo.png" alt="Xcellent Management Consulting" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div><div class="m-item"><img src="img/xcellent-logo.png" alt="" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div><div class="m-item"><img src="img/xcellent-logo.png" alt="" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div><div class="m-item"><img src="img/xcellent-logo.png" alt="" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div>
+      <div aria-hidden="true" style="display:flex"><div class="m-item"><img src="img/xcellent-logo.png" alt="" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div><div class="m-item"><img src="img/xcellent-logo.png" alt="" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div><div class="m-item"><img src="img/xcellent-logo.png" alt="" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div><div class="m-item"><img src="img/xcellent-logo.png" alt="" width="640" height="244"><span class="m-txt"><b>Xcellent Management Consulting</b></span><i class="m-sep"></i></div></div>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
