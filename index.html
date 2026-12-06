@@ -443,6 +443,38 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
 @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (max-width:640px){.partners{flex-direction:column}.partners-label{padding:10px 16px;font-size:12px;justify-content:center}.partners-label::after{display:none}.m-item{padding:12px 22px;gap:12px}.m-item img{height:34px}.m-item .m-txt{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
+/* ===== background accents v2 ===== */
+/* hero: blue shape behind the photos + dotted ring */
+.collage::before{content:"";position:absolute;right:-4%;top:-6%;width:70%;height:84%;border-radius:32px;background:linear-gradient(140deg,var(--blue) 0%,#3B6CF0 55%,var(--sky) 100%);transform:rotate(4deg);opacity:.9;z-index:0}
+.collage::after{content:"";position:absolute;left:-6%;bottom:-8%;width:150px;height:150px;background:radial-gradient(circle,rgba(15,155,132,.55) 2px,transparent 2.5px) 0 0/16px 16px;border-radius:50%;z-index:0;opacity:.8}
+.collage .ph,.collage .float{z-index:1}
+/* ecosystem: orbit rings */
+.eco::before,.eco::after{content:"";position:absolute;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.eco::before{width:62%;aspect-ratio:1;border:1.5px dashed rgba(31,79,216,.22)}
+.eco::after{width:92%;aspect-ratio:1;background:radial-gradient(circle,rgba(31,79,216,.10) 0%,rgba(31,79,216,.04) 45%,transparent 70%);border:1px solid rgba(31,79,216,.10)}
+.eco-hub{box-shadow:0 0 0 14px rgba(31,79,216,.06),0 0 0 30px rgba(31,79,216,.035)}
+.eco-hub,.eco-pills{z-index:1}
+/* brand watermark */
+#untuk-siapa,#cara-kerja,#model{position:relative;overflow:hidden}
+#untuk-siapa::before,#cara-kerja::before,#model::before{content:"";position:absolute;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='300 300 1000 1000'%3E%3Cg fill='none' stroke='%231F4FD8' stroke-opacity='.07' stroke-width='67' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M410 611H546'/%3E%3Cpath d='M477.5 726V900a89 89 0 0 0 178 0v-63'/%3E%3Cpath d='M680.7 748.7A89.5 89.5 0 0 1 833.5 812v176'/%3E%3Cpath d='M833.5 812a89 89 0 0 1 178 0v88a89 89 0 0 0 178 0V726'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+#untuk-siapa::before{width:520px;height:520px;right:-110px;top:-60px}
+#cara-kerja::before{width:600px;height:600px;right:-140px;bottom:-160px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='300 300 1000 1000'%3E%3Cg fill='none' stroke='%230F9B84' stroke-opacity='.08' stroke-width='67' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M410 611H546'/%3E%3Cpath d='M477.5 726V900a89 89 0 0 0 178 0v-63'/%3E%3Cpath d='M680.7 748.7A89.5 89.5 0 0 1 833.5 812v176'/%3E%3Cpath d='M833.5 812a89 89 0 0 1 178 0v88a89 89 0 0 0 178 0V726'/%3E%3C/g%3E%3C/svg%3E")}
+#model::before{width:460px;height:460px;right:-80px;top:-40px}
+#untuk-siapa .wrap,#cara-kerja .wrap,#model .wrap{position:relative;z-index:1}
+/* industry cards: soft color wash */
+.ind{background:linear-gradient(140deg,#fff 55%,color-mix(in srgb,currentColor 9%,#fff) 100%);border-color:color-mix(in srgb,currentColor 16%,#E1E6F2)}
+/* cara kerja: tinted section */
+#cara-kerja{background:
+  radial-gradient(600px 420px at 0% 0%,rgba(31,79,216,.08),transparent 65%),
+  radial-gradient(600px 420px at 100% 100%,rgba(15,155,132,.10),transparent 65%),
+  linear-gradient(180deg,#fff,#F3F8FB)}
+.step-card{box-shadow:0 10px 28px rgba(14,26,68,.06)}
+.cara-photo{position:relative;overflow:visible}
+.cara-photo img{border-radius:22px;position:relative;z-index:1}
+.cara-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:22px;background:linear-gradient(140deg,var(--teal),var(--sky));opacity:.85}
+@media (max-width:620px){.eco::before,.eco::after{display:none}}
+@media (max-width:640px){.collage::before{right:-2%;width:80%}.collage::after{display:none}#untuk-siapa::before,#model::before{width:300px;height:300px;right:-90px}#cara-kerja::before{width:340px;height:340px}.cara-photo::before{inset:12px -10px -12px 12px}}
 </style>
 </head>
 <body>
