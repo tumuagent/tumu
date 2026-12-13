@@ -475,6 +475,33 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
 .cara-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:22px;background:linear-gradient(140deg,var(--teal),var(--sky));opacity:.85}
 @media (max-width:620px){.eco::before,.eco::after{display:none}}
 @media (max-width:640px){.collage::before{right:-2%;width:80%}.collage::after{display:none}#untuk-siapa::before,#model::before{width:300px;height:300px;right:-90px}#cara-kerja::before{width:340px;height:340px}.cara-photo::before{inset:12px -10px -12px 12px}}
+
+/* ===== two demo systems ===== */
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 10px 22px rgba(15,155,132,.25)}
+.btn-teal:hover{background:#0C8572}
+.win-stack{position:relative;width:100%;max-width:560px;display:flex;flex-direction:column}
+.win-stack .win{max-width:none}
+.win-stack .w1{width:84%}
+.win-stack .w2{width:76%;align-self:flex-end;margin-top:-18%;box-shadow:0 30px 60px rgba(0,0,0,.45);outline:3px solid rgba(255,255,255,.6)}
+.demos{margin-top:24px;display:grid;grid-template-columns:1fr;gap:20px}
+@media (min-width:900px){.demos{grid-template-columns:1fr 1fr}}
+.demo{border-radius:var(--r);overflow:hidden;color:#C9D4F2;display:flex;flex-direction:column}
+.d-los{background:linear-gradient(160deg,var(--navy) 0%,#17307E 100%)}
+.d-prod{background:linear-gradient(160deg,#0B3B3F 0%,#0E5E57 100%)}
+.demo-shot{padding:18px 18px 0;height:190px;overflow:hidden}
+.demo-shot img{width:100%;height:auto;border-radius:10px 10px 0 0;display:block;box-shadow:0 -6px 30px rgba(0,0,0,.3)}
+.demo-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.demo-kicker{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8FB0FF}
+.d-prod .demo-kicker{color:#7FE3CF}
+.demo b{display:block;color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-size:19px;margin-top:4px}
+.demo-url{font-size:14px;color:#DCE5FF;text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+.demo p{margin:10px 0 0;font-size:14.5px}
+.demo .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.demo .tags em{font-style:normal;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.09);color:#DCE5FF}
+.demo-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:18px}
+.demo-note{margin:14px 0 0;text-align:center;font-size:14.5px;color:var(--muted)}
+.demo-note strong{color:var(--ink);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (max-width:640px){.demo-shot{height:150px;padding:14px 14px 0}.demo-body{padding:18px}}
 </style>
 </head>
 <body>
@@ -558,7 +585,7 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
       <div class="fact"><span class="ic c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><div><b>2 pilar</b><span>People &amp; System Development</span></div></div>
       <div class="fact"><span class="ic c-teal"><svg><use href="#ic-people"/></svg></span><div><b>24 topik</b><span>Training leadership &amp; manufaktur</span></div></div>
       <div class="fact"><span class="ic c-amber"><svg><use href="#ic-system"/></svg></span><div><b>3 modul inti</b><span>Inventory, produksi, purchase</span></div></div>
-      <div class="fact"><span class="ic c-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 14 9-14 9V3Z"/></svg></span><div><b>Demo live</b><span>Sistem bisa langsung dicoba</span></div></div>
+      <div class="fact"><span class="ic c-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 14 9-14 9V3Z"/></svg></span><div><b>2 demo live</b><span>Sistem gudang &amp; produksi, bisa langsung dicoba</span></div></div>
     </div>
   </div>
 </section>
@@ -742,24 +769,31 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
           <span class="pb-kicker c-blue"><svg><use href="#ic-system"/></svg>02 · System Development</span>
           <h3>Sistem yang mengikuti alur kerja Anda.</h3>
           <p>Kami membangun dan menerapkan sistem operasional berbasis web yang bisa dibuka dari HP. Setiap pergerakan barang, order, dan pembelian tercatat dan bisa dipantau langsung.</p>
-          <div class="cred" aria-label="Akun demo TUMU LOS">
-            <span class="cred-label">Akun demo, bebas dicoba</span>
+          <div class="cred" aria-label="Akun demo TUMU LOS dan TUMU Produksi">
+            <span class="cred-label">Akun demo untuk kedua sistem, bebas dicoba</span>
             <div class="cred-row">
               <div class="cred-item"><small>Username</small><code>demo</code><button type="button" class="copy" data-copy="demo" aria-label="Salin username">Salin</button></div>
               <div class="cred-item"><small>Password</small><code>123</code><button type="button" class="copy" data-copy="123" aria-label="Salin password">Salin</button></div>
             </div>
           </div>
           <div class="intro-cta">
-            <a class="btn btn-primary" href="https://ops.tumu.co.id/" target="_blank" rel="noopener">Coba sistemnya sekarang<svg><use href="#ic-arrow"/></svg></a>
-            <a class="btn btn-line" href="https://wa.me/6285882672909?text=Halo+Tumu%2C+saya+sudah+coba+demo+TUMU+LOS+dan+mau+diskusi+sistem+untuk+bisnis+saya"><svg><use href="#ic-wa"/></svg>Diskusikan kebutuhan Anda</a>
+            <a class="btn btn-primary" href="https://ops.tumu.co.id/" target="_blank" rel="noopener">Coba TUMU LOS<svg><use href="#ic-arrow"/></svg></a>
+            <a class="btn btn-teal" href="https://production.tumu.co.id/" target="_blank" rel="noopener">Coba TUMU Produksi<svg><use href="#ic-arrow"/></svg></a>
+            <a class="btn btn-line" href="https://wa.me/6285882672909?text=Halo+Tumu%2C+saya+sudah+coba+demo+sistem+Tumu+dan+mau+diskusi+untuk+bisnis+saya"><svg><use href="#ic-wa"/></svg>Diskusikan kebutuhan Anda</a>
           </div>
         </div>
         <div class="pb-photo">
           <div class="mock">
             <div class="mock-bg"><img src="img/warehouse.jpg" alt="" width="1600" height="873" loading="lazy"></div>
-            <div class="win">
-              <div class="win-bar"><i></i><i></i><i></i><span>ops.tumu.co.id</span></div>
-              <img src="img/los-stock.jpg" alt="Tampilan halaman Stok &amp; Lokasi Gudang di TUMU Logistic Operation System" width="1400" height="831" loading="lazy">
+            <div class="win-stack">
+              <div class="win w1">
+                <div class="win-bar"><i></i><i></i><i></i><span>ops.tumu.co.id</span></div>
+                <img src="img/los-stock.jpg" alt="Tampilan halaman Stok &amp; Lokasi Gudang di TUMU Logistic Operation System" width="1400" height="831" loading="lazy">
+              </div>
+              <div class="win w2">
+                <div class="win-bar"><i></i><i></i><i></i><span>production.tumu.co.id</span></div>
+                <img src="img/prod-dashboard.jpg" alt="Tampilan Dashboard evaluasi produksi di TUMU Produksi" width="1400" height="836" loading="lazy">
+              </div>
             </div>
           </div>
         </div>
@@ -782,10 +816,10 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
             <h4>Production Management</h4>
             <p>Rencana produksi dan pengiriman berbasis data.</p>
             <ul>
-              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Order customer dari Excel, kalkulasi otomatis</li>
-              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Kalkulasi kebutuhan stok raw material</li>
-              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Packing box → pallet → truk/kontainer dengan biaya termurah</li>
-              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Perencana kapasitas &amp; man power (takt time)</li>
+              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Planning per tanggal, shift &amp; mesin, lengkap dengan loading kapasitas</li>
+              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Andon realtime: status mesin, output &amp; efisiensi</li>
+              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Dashboard plan vs aktual &amp; pareto downtime</li>
+              <li><svg style="color:var(--amber)"><use href="#ic-check"/></svg>Kebutuhan &amp; ratio stok raw material harian</li>
             </ul>
           </div>
           <div class="mod">
@@ -800,20 +834,37 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
             </ul>
           </div>
         </div>
-        <div class="los">
-          <div class="los-l">
-            <span class="logo-mark logo--light" style="background:#fff;color:var(--blue)"><svg><use href="#tumu-mark"/></svg></span>
-            <div>
-              <b>Coba langsung: TUMU Logistic Operation System</b>
-              <span>Sistem buatan Tumu untuk operasional gudang &amp; pengiriman. Buka <strong>ops.tumu.co.id</strong>, lalu masuk dengan username <strong>demo</strong> dan password <strong>123</strong>.</span>
+        <div class="demos">
+          <div class="demo d-los">
+            <div class="demo-shot"><img src="img/los-stock.jpg" alt="" width="1400" height="831" loading="lazy"></div>
+            <div class="demo-body">
+              <span class="demo-kicker">Gudang &amp; logistik</span>
+              <b>TUMU Logistic Operation System</b>
+              <a class="demo-url" href="https://ops.tumu.co.id/" target="_blank" rel="noopener">ops.tumu.co.id</a>
+              <p>Untuk operasional gudang &amp; pengiriman: stok per lokasi, scan QR, picking, delivery sampai ekspor-impor.</p>
               <div class="tags"><em>Sales</em><em>Stock</em><em>Warehouse</em><em>Delivery</em><em>EXIM &amp; D&amp;D</em><em>Kuota import</em></div>
+              <div class="demo-cta">
+                <a class="btn btn-white btn-sm" href="https://ops.tumu.co.id/" target="_blank" rel="noopener">Trial TUMU LOS<svg><use href="#ic-arrow"/></svg></a>
+                <a class="btn btn-ghost btn-sm" href="https://wa.me/6285882672909?text=Halo+Tumu%2C+saya+mau+demo+TUMU+LOS+didampingi+tim"><svg><use href="#ic-wa"/></svg>Demo didampingi tim</a>
+              </div>
             </div>
           </div>
-          <div style="display:flex;flex-wrap:wrap;gap:10px">
-            <a class="btn btn-white btn-sm" href="https://ops.tumu.co.id/" target="_blank" rel="noopener">Trial TUMU LOS<svg><use href="#ic-arrow"/></svg></a>
-            <a class="btn btn-ghost btn-sm" href="https://wa.me/6285882672909?text=Halo+Tumu%2C+saya+mau+demo+TUMU+LOS+didampingi+tim"><svg><use href="#ic-wa"/></svg>Demo didampingi tim</a>
+          <div class="demo d-prod">
+            <div class="demo-shot"><img src="img/prod-dashboard.jpg" alt="" width="1400" height="836" loading="lazy"></div>
+            <div class="demo-body">
+              <span class="demo-kicker">Produksi</span>
+              <b>TUMU Produksi</b>
+              <a class="demo-url" href="https://production.tumu.co.id/" target="_blank" rel="noopener">production.tumu.co.id</a>
+              <p>Untuk lantai produksi: planning per shift &amp; mesin, andon realtime, efisiensi, downtime, dan pemakaian material.</p>
+              <div class="tags"><em>Planning</em><em>Andon</em><em>Efisiensi</em><em>Downtime</em><em>Material</em><em>Dashboard</em></div>
+              <div class="demo-cta">
+                <a class="btn btn-white btn-sm" href="https://production.tumu.co.id/" target="_blank" rel="noopener">Trial TUMU Produksi<svg><use href="#ic-arrow"/></svg></a>
+                <a class="btn btn-ghost btn-sm" href="https://wa.me/6285882672909?text=Halo+Tumu%2C+saya+mau+demo+TUMU+Produksi+didampingi+tim"><svg><use href="#ic-wa"/></svg>Demo didampingi tim</a>
+              </div>
+            </div>
           </div>
         </div>
+        <p class="demo-note">Masuk ke kedua sistem dengan username <strong>demo</strong> dan password <strong>123</strong>.</p>
       </div>
     </article>
 
@@ -918,6 +969,7 @@ footer .wrap{padding-top:56px;padding-bottom:36px}
           <li><a href="#people">People Development</a></li>
           <li><a href="#system">System Development</a></li>
           <li><a href="https://ops.tumu.co.id/" target="_blank" rel="noopener">Trial TUMU LOS</a></li>
+          <li><a href="https://production.tumu.co.id/" target="_blank" rel="noopener">Trial TUMU Produksi</a></li>
         </ul>
       </div>
       <div>
